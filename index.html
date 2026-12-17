@@ -271,6 +271,27 @@
     }
     .pub-links a:hover { background: var(--accent); color: #fff; }
 
+    /* --- NEW PAPER --- */
+    #new-paper { padding-block: 64px 16px; }
+    #new-paper .section-title { margin-bottom: 20px; }
+    #new-paper .pub-title { font-size: 18px; text-wrap: balance; }
+    #new-paper p { margin: 14px 0 20px; font-size: 14px; }
+    #new-paper .pub-affiliations {
+      flex: 1;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      list-style: none;
+      font-size: 13px;
+      color: var(--text-secondary);
+    }
+    #new-paper li {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      line-height: 1.3;
+    }
+    #new-paper img { width: 30px; height: 30px; }
+
     /* --- EXPERIENCE --- */
     .exp-grid { display: flex; flex-direction: column; gap: 16px; }
     .exp-card {
@@ -354,6 +375,10 @@
     }
 
     /* --- RESPONSIVE --- */
+    @media (max-width: 720px) {
+      nav .nav-links { gap: 14px; }
+      #new-paper .pub-affiliations { grid-template-columns: repeat(2, 1fr); }
+    }
     @media (max-width: 640px) {
       .hero {
         flex-direction: column;
@@ -375,6 +400,16 @@
       .exp-date { min-width: auto; }
     }
 
+    @media (max-width: 420px) {
+      nav .nav-links {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2px 8px;
+        text-align: center;
+      }
+      #new-paper .pub-links { flex-direction: column; align-items: flex-start; gap: 16px; }
+      #new-paper .pub-affiliations { width: 100%; padding-left: 0; border-left: none; }
+    }
     @media (max-width: 380px) {
       .pub-affiliations { gap: 7px; padding-left: 8px; }
     }
@@ -396,6 +431,7 @@
     <div class="nav-links">
       <a href="#about">About</a>
       <a href="#news">News</a>
+      <a href="#new-paper">New Paper</a>
       <a href="#publications">Publications</a>
       <a href="#experience">Experience</a>
       <a href="#projects">Projects</a>
@@ -479,8 +515,31 @@
     </ul>
   </section>
 
+  <!-- Affiliation logo credits: images/universities/credits.txt -->
+  <section id="new-paper">
+    <h2 class="section-title">New Paper</h2>
+    <article>
+      <div class="pub-venue">arXiv 2026</div>
+      <h3 class="pub-title">Refit: Model- and Workload-Driven Reconfiguration of Cross-Vendor Clusters for Cost-Efficient LLM Serving</h3>
+      <div class="pub-authors"><strong>Y.&nbsp;Jiang</strong>*, Z.&nbsp;Mao*, J.&nbsp;Nie*, Z.&nbsp;Cao, T.&nbsp;Wang, H.&nbsp;Wu, H.&nbsp;Shen, R.&nbsp;Antonova, R.&nbsp;Mullins, Y.&nbsp;Xu, B.&nbsp;Yuan, F.&nbsp;Fu, A.&nbsp;Chowdhery, A.&nbsp;Aziz, I.&nbsp;Stoica, E.&nbsp;Yoneki</div>
+      <p>Refit helps teams decide whether to spend a fixed budget on GPUs, faster interconnects, or both. In tests on two clusters combining NVIDIA and AMD GPUs, it improved LLM serving cost efficiency by 45% on average compared with optimizing model deployment alone.</p>
+      <div class="pub-links">
+        <a href="https://arxiv.org/abs/2612.15982v1" target="_blank">Paper</a>
+        <ul class="pub-affiliations" aria-label="Author affiliations">
+          <li title="University of Cambridge"><img src="images/universities/cambridge.png" alt="">Cambridge</li>
+          <li title="University of California, Berkeley"><img src="images/universities/berkeley.png" alt="">UC Berkeley</li>
+          <li><img src="images/reflection-ai.png" alt="">Reflection AI</li>
+          <li title="University of Illinois Urbana-Champaign"><img src="images/universities/illinois.png" alt="">UIUC</li>
+          <li><img src="images/meta.png" alt="">Meta</li>
+          <li title="The Hong Kong University of Science and Technology"><img src="images/universities/hkust.png" alt="">HKUST</li>
+          <li title="Shanghai Jiao Tong University"><img src="images/universities/sjtu.png" alt="">SJTU</li>
+          <li title="Stanford University"><img src="images/universities/stanford.png" alt="">Stanford</li>
+        </ul>
+      </div>
+    </article>
+  </section>
+
   <!-- PUBLICATIONS -->
-  <!-- University logo credits: images/universities/credits.txt -->
   <section id="publications">
     <h2 class="section-title">Publications</h2>
 
@@ -755,6 +814,15 @@
 
     <h3 style="font-size:14px; font-weight:600; color:var(--text-secondary); margin:32px 0 16px; text-transform:uppercase; letter-spacing:0.05em;">Preprints</h3>
     <ul class="pub-list">
+      <li class="pub-item">
+        <div class="pub-venue">arXiv 2026</div>
+        <div class="pub-title">PipeLilt: Reducing Bubbles in Pipeline-Parallel LLM Serving</div>
+        <div class="pub-authors"><strong>Y.&nbsp;Jiang</strong>*, Y.&nbsp;Xu*, H.&nbsp;Wu, Z.&nbsp;Shu, E.K.&nbsp;Ardestani, A.&nbsp;Aziz</div>
+        <div class="pub-links">
+          <a href="https://arxiv.org/abs/2611.36722" target="_blank">Paper</a>
+          <a href="https://papers.cool/arxiv/2611.36722" target="_blank">Papers.cool</a>
+        </div>
+      </li>
       <li class="pub-item">
         <div class="pub-venue">arXiv 2026</div>
         <div class="pub-title">Introducing Cluster Efficiency to LLM Serving: Pooling Economical Accelerators over Fast Interconnects</div>

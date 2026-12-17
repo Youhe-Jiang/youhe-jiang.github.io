@@ -1,6 +1,6 @@
-University affiliations
+Author affiliations
 
-These marks identify the authors' university affiliations, not endorsements.
+These marks identify the authors' affiliations, not endorsements.
 The originals below were exported as small PNGs for this page.
 
 sjtu.png - Shanghai Jiao Tong University
@@ -48,3 +48,15 @@ https://commons.wikimedia.org/wiki/File:Purdue_Boilermakers_logo.svg
 
 xidian.png - Xidian University
 https://zh.wikipedia.org/wiki/File:Xidian_University_Logo.svg
+
+illinois.png - University of Illinois Urbana-Champaign
+https://commons.wikimedia.org/wiki/File:Illinois_Fighting_Illini_logo.svg
+
+stanford.png - Stanford University
+https://commons.wikimedia.org/wiki/File:Stanford_Cardinal_logo.svg
+
+../reflection-ai.png - Reflection AI
+https://reflection.ai/icon.svg
+
+../meta.png - Meta
+https://commons.wikimedia.org/wiki/File:Meta_Platforms_Inc._logo_(cropped).svg
