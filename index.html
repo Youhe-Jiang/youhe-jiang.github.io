@@ -275,7 +275,7 @@
     #new-paper { padding-block: 64px 16px; }
     #new-paper .section-title { margin-bottom: 20px; }
     #new-paper .pub-title { font-size: 18px; text-wrap: balance; }
-    #new-paper p { margin: 14px 0 20px; font-size: 14px; }
+    #new-paper .pub-links { margin-top: 16px; }
     #new-paper .pub-affiliations {
       flex: 1;
       display: grid;
@@ -521,8 +521,7 @@
     <article>
       <div class="pub-venue">arXiv 2026</div>
       <h3 class="pub-title">Refit: Model- and Workload-Driven Reconfiguration of Cross-Vendor Clusters for Cost-Efficient LLM Serving</h3>
-      <div class="pub-authors"><strong>Y.&nbsp;Jiang</strong>*, Z.&nbsp;Mao*, J.&nbsp;Nie*, Z.&nbsp;Cao, T.&nbsp;Wang, H.&nbsp;Wu, H.&nbsp;Shen, R.&nbsp;Antonova, R.&nbsp;Mullins, Y.&nbsp;Xu, B.&nbsp;Yuan, F.&nbsp;Fu, A.&nbsp;Chowdhery, A.&nbsp;Aziz, I.&nbsp;Stoica, E.&nbsp;Yoneki</div>
-      <p>Refit helps teams decide whether to spend a fixed budget on GPUs, faster interconnects, or both. In tests on two clusters combining NVIDIA and AMD GPUs, it improved LLM serving cost efficiency by 45% on average compared with optimizing model deployment alone.</p>
+      <div class="pub-authors"><strong>Y.&nbsp;Jiang</strong>, Z.&nbsp;Mao, J.&nbsp;Nie, Z.&nbsp;Cao, T.&nbsp;Wang, H.&nbsp;Wu, H.&nbsp;Shen, R.&nbsp;Antonova, R.&nbsp;Mullins, Y.&nbsp;Xu, B.&nbsp;Yuan, F.&nbsp;Fu, A.&nbsp;Chowdhery, A.&nbsp;Aziz, I.&nbsp;Stoica, E.&nbsp;Yoneki</div>
       <div class="pub-links">
         <a href="https://arxiv.org/abs/2612.15982v1" target="_blank">Paper</a>
         <ul class="pub-affiliations" aria-label="Author affiliations">
@@ -551,8 +550,9 @@
         <div class="pub-authors"><strong>Y. Jiang</strong>, H. Wang, H. Bao, K. Jiang, J. Chen, J. Zhu, F. Fu, J. Zhang</div>
         <div class="pub-links">
           <a href="https://arxiv.org/abs/2606.19271" target="_blank">Paper</a>
-          <span class="pub-affiliations" role="group" aria-label="University affiliations">
+          <span class="pub-affiliations" role="group" aria-label="Author affiliations">
             <img src="images/universities/sjtu.png" width="32" height="32" alt="Shanghai Jiao Tong University" title="Shanghai Jiao Tong University">
+            <img src="images/shengshu.png" width="72" height="35" alt="Shengshu Technology" title="Shengshu Technology">
             <img src="images/universities/tsinghua.png" width="32" height="32" alt="Tsinghua University" title="Tsinghua University">
           </span>
         </div>
@@ -563,7 +563,8 @@
         <div class="pub-authors">L. Zhang*, <strong>Y. Jiang</strong>*, G. He, X. Chen, H. Lv, Q. Yao, N. Ma, F. Fu, K. Chen</div>
         <div class="pub-links">
           <a href="https://arxiv.org/abs/2508.15601" target="_blank">Paper</a>
-          <span class="pub-affiliations" role="group" aria-label="University affiliations">
+          <span class="pub-affiliations" role="group" aria-label="Author affiliations">
+            <img src="images/shlab.png" width="62" height="36" alt="Shanghai AI Laboratory" title="Shanghai AI Laboratory">
             <img src="images/universities/sjtu.png" width="32" height="32" alt="Shanghai Jiao Tong University" title="Shanghai Jiao Tong University">
           </span>
         </div>
@@ -611,11 +612,12 @@
         <div class="pub-authors">W. He, <strong>Y. Jiang</strong>, P. Zhao, Q. Xu, E. Yoneki, B. Cui, F. Fu</div>
         <div class="pub-links">
           <a href="https://arxiv.org/abs/2602.14516" target="_blank">Paper</a>
-          <span class="pub-affiliations" role="group" aria-label="University affiliations">
+          <span class="pub-affiliations" role="group" aria-label="Author affiliations">
             <img src="images/universities/sjtu.png" width="32" height="32" alt="Shanghai Jiao Tong University" title="Shanghai Jiao Tong University">
             <img src="images/universities/seu.png" width="32" height="32" alt="Southeast University" title="Southeast University">
             <img src="images/universities/cambridge.png" width="26" height="31" alt="University of Cambridge" title="University of Cambridge">
             <img src="images/universities/pku.png" width="32" height="32" alt="Peking University" title="Peking University">
+            <img src="images/oceanbase.png" width="38" height="38" alt="OceanBase, Ant Group" title="OceanBase, Ant Group">
           </span>
         </div>
       </li>
@@ -625,11 +627,12 @@
         <div class="pub-authors">X. Yao, <strong>Y. Jiang</strong>, I. Badanin, Q. Hu, B. Yuan, I. Schlag, E. Yoneki, A. Klimovic</div>
         <div class="pub-links">
           <a href="https://www.usenix.org/system/files/osdi26-yao.pdf" target="_blank">Paper</a>
-          <span class="pub-affiliations" role="group" aria-label="University affiliations">
+          <span class="pub-affiliations" role="group" aria-label="Author affiliations">
             <img src="images/universities/eth.png" width="69" height="12" alt="ETH Zurich" title="ETH Zurich">
             <img src="images/universities/cambridge.png" width="26" height="31" alt="University of Cambridge" title="University of Cambridge">
             <img src="images/universities/epfl.png" width="47" height="14" alt="EPFL (Swiss Federal Institute of Technology Lausanne)" title="EPFL (Swiss Federal Institute of Technology Lausanne)">
             <img src="images/universities/mit.png" width="36" height="21" alt="Massachusetts Institute of Technology" title="Massachusetts Institute of Technology">
+            <img src="images/eth-ai-center.png" width="34" height="34" alt="ETH AI Center" title="ETH AI Center">
             <img src="images/universities/hkust.png" width="21" height="32" alt="The Hong Kong University of Science and Technology" title="The Hong Kong University of Science and Technology">
           </span>
         </div>
@@ -705,8 +708,9 @@
         <div class="pub-authors">G. He*, <strong>Y. Jiang</strong>*, W. Xiao, K. Jiang, S. Wang, J. Wang, Z. Du, Z. Jiang, X. Zhang, B. Yuan, E. Yoneki</div>
         <div class="pub-links">
           <a href="https://arxiv.org/abs/2509.15940" target="_blank">Paper</a>
-          <span class="pub-affiliations" role="group" aria-label="University affiliations">
+          <span class="pub-affiliations" role="group" aria-label="Author affiliations">
             <img src="images/universities/cambridge.png" width="26" height="31" alt="University of Cambridge" title="University of Cambridge">
+            <img src="images/bytedance-seed.png" width="105" height="14" alt="ByteDance Seed" title="ByteDance Seed">
             <img src="images/universities/hkust.png" width="21" height="32" alt="The Hong Kong University of Science and Technology" title="The Hong Kong University of Science and Technology">
           </span>
         </div>
@@ -805,8 +809,9 @@
         <div class="pub-authors"><strong>Y. Jiang</strong>, H. Gu, Y. Lu, X. Yu</div>
         <div class="pub-links">
           <a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9211480" target="_blank">Paper</a>
-          <span class="pub-affiliations" role="group" aria-label="University affiliations">
+          <span class="pub-affiliations" role="group" aria-label="Author affiliations">
             <img src="images/universities/xidian.png" width="32" height="32" alt="Xidian University" title="Xidian University">
+            <img src="images/ict-cas.png" width="36" height="30" alt="Institute of Computing Technology, Chinese Academy of Sciences" title="Institute of Computing Technology, Chinese Academy of Sciences">
           </span>
         </div>
       </li>
@@ -817,7 +822,7 @@
       <li class="pub-item">
         <div class="pub-venue">arXiv 2026</div>
         <div class="pub-title">PipeLilt: Reducing Bubbles in Pipeline-Parallel LLM Serving</div>
-        <div class="pub-authors"><strong>Y.&nbsp;Jiang</strong>*, Y.&nbsp;Xu*, H.&nbsp;Wu, Z.&nbsp;Shu, E.K.&nbsp;Ardestani, A.&nbsp;Aziz</div>
+        <div class="pub-authors"><strong>Y.&nbsp;Jiang</strong>, Y.&nbsp;Xu, H.&nbsp;Wu, Z.&nbsp;Shu, E.K.&nbsp;Ardestani, A.&nbsp;Aziz</div>
         <div class="pub-links">
           <a href="https://arxiv.org/abs/2611.36722" target="_blank">Paper</a>
           <a href="https://papers.cool/arxiv/2611.36722" target="_blank">Papers.cool</a>

@@ -60,3 +60,21 @@ https://reflection.ai/icon.svg
 
 ../meta.png - Meta
 https://commons.wikimedia.org/wiki/File:Meta_Platforms_Inc._logo_(cropped).svg
+
+../ict-cas.png - Institute of Computing Technology, Chinese Academy of Sciences
+https://asg.ict.ac.cn/images/logo.png
+
+../shengshu.png - Shengshu Technology
+https://prtimes.jp/main/html/rd/p/000000004.000160300.html
+
+../shlab.png - Shanghai AI Laboratory
+https://www.shlab.org.cn/static/asset/img/share-logo.png
+
+../oceanbase.png - OceanBase, Ant Group
+https://github.com/oceanbase
+
+../eth-ai-center.png - ETH AI Center
+https://github.com/ETH-AI-Center
+
+../bytedance-seed.png - ByteDance Seed
+https://seed.bytedance.com/en/
