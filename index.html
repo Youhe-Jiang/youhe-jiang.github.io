@@ -244,7 +244,20 @@
     .pub-links {
       margin-top: 8px;
       display: flex;
+      align-items: center;
       gap: 10px;
+    }
+    .pub-affiliations {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+      padding-left: 12px;
+      border-left: 1px solid var(--border);
+    }
+    .pub-affiliations img {
+      min-width: 0;
+      object-fit: contain;
     }
     .pub-links a {
       font-size: 12px;
@@ -362,6 +375,10 @@
       .exp-date { min-width: auto; }
     }
 
+    @media (max-width: 380px) {
+      .pub-affiliations { gap: 7px; padding-left: 8px; }
+    }
+
     /* --- SVG ICONS inline --- */
     .icon {
       width: 16px;
@@ -463,6 +480,7 @@
   </section>
 
   <!-- PUBLICATIONS -->
+  <!-- University logo credits: images/universities/credits.txt -->
   <section id="publications">
     <h2 class="section-title">Publications</h2>
 
@@ -474,6 +492,10 @@
         <div class="pub-authors"><strong>Y. Jiang</strong>, H. Wang, H. Bao, K. Jiang, J. Chen, J. Zhu, F. Fu, J. Zhang</div>
         <div class="pub-links">
           <a href="https://arxiv.org/abs/2606.19271" target="_blank">Paper</a>
+          <span class="pub-affiliations" role="group" aria-label="University affiliations">
+            <img src="images/universities/sjtu.png" width="32" height="32" alt="Shanghai Jiao Tong University" title="Shanghai Jiao Tong University">
+            <img src="images/universities/tsinghua.png" width="32" height="32" alt="Tsinghua University" title="Tsinghua University">
+          </span>
         </div>
       </li>
       <li class="pub-item">
@@ -482,6 +504,9 @@
         <div class="pub-authors">L. Zhang*, <strong>Y. Jiang</strong>*, G. He, X. Chen, H. Lv, Q. Yao, N. Ma, F. Fu, K. Chen</div>
         <div class="pub-links">
           <a href="https://arxiv.org/abs/2508.15601" target="_blank">Paper</a>
+          <span class="pub-affiliations" role="group" aria-label="University affiliations">
+            <img src="images/universities/sjtu.png" width="32" height="32" alt="Shanghai Jiao Tong University" title="Shanghai Jiao Tong University">
+          </span>
         </div>
       </li>
       <li class="pub-item">
@@ -490,6 +515,10 @@
         <div class="pub-authors">J. Zhang, H. Wang, K. Jiang, K. Zheng, <strong>Y. Jiang</strong>, I. Stoica, J. Chen, J. Zhu, J.E. Gonzalez</div>
         <div class="pub-links">
           <a href="https://arxiv.org/abs/2602.12675" target="_blank">Paper</a>
+          <span class="pub-affiliations" role="group" aria-label="University affiliations">
+            <img src="images/universities/tsinghua.png" width="32" height="32" alt="Tsinghua University" title="Tsinghua University">
+            <img src="images/universities/berkeley.png" width="32" height="32" alt="University of California, Berkeley" title="University of California, Berkeley">
+          </span>
         </div>
       </li>
       <li class="pub-item">
@@ -498,6 +527,11 @@
         <div class="pub-authors"><strong>Y. Jiang</strong>, W. Li, Y. Peng, J. Zhang, R. Yan, J. Chen, X. Han, F. Fu, B. Yuan</div>
         <div class="pub-links">
           <a href="https://openreview.net/pdf?id=fVG57FKBNp" target="_blank">Paper</a>
+          <span class="pub-affiliations" role="group" aria-label="University affiliations">
+            <img src="images/universities/hkust.png" width="21" height="32" alt="The Hong Kong University of Science and Technology" title="The Hong Kong University of Science and Technology">
+            <img src="images/universities/tsinghua.png" width="32" height="32" alt="Tsinghua University" title="Tsinghua University">
+            <img src="images/universities/sjtu.png" width="32" height="32" alt="Shanghai Jiao Tong University" title="Shanghai Jiao Tong University">
+          </span>
         </div>
       </li>
       <li class="pub-item">
@@ -506,6 +540,10 @@
         <div class="pub-authors"><strong>Y. Jiang</strong>, F. Fu, T. Wang, G. He, E. Yoneki</div>
         <div class="pub-links">
           <a href="https://arxiv.org/abs/2602.12151" target="_blank">Paper</a>
+          <span class="pub-affiliations" role="group" aria-label="University affiliations">
+            <img src="images/universities/cambridge.png" width="26" height="31" alt="University of Cambridge" title="University of Cambridge">
+            <img src="images/universities/sjtu.png" width="32" height="32" alt="Shanghai Jiao Tong University" title="Shanghai Jiao Tong University">
+          </span>
         </div>
       </li>
       <li class="pub-item">
@@ -514,6 +552,12 @@
         <div class="pub-authors">W. He, <strong>Y. Jiang</strong>, P. Zhao, Q. Xu, E. Yoneki, B. Cui, F. Fu</div>
         <div class="pub-links">
           <a href="https://arxiv.org/abs/2602.14516" target="_blank">Paper</a>
+          <span class="pub-affiliations" role="group" aria-label="University affiliations">
+            <img src="images/universities/sjtu.png" width="32" height="32" alt="Shanghai Jiao Tong University" title="Shanghai Jiao Tong University">
+            <img src="images/universities/seu.png" width="32" height="32" alt="Southeast University" title="Southeast University">
+            <img src="images/universities/cambridge.png" width="26" height="31" alt="University of Cambridge" title="University of Cambridge">
+            <img src="images/universities/pku.png" width="32" height="32" alt="Peking University" title="Peking University">
+          </span>
         </div>
       </li>
       <li class="pub-item">
@@ -522,6 +566,13 @@
         <div class="pub-authors">X. Yao, <strong>Y. Jiang</strong>, I. Badanin, Q. Hu, B. Yuan, I. Schlag, E. Yoneki, A. Klimovic</div>
         <div class="pub-links">
           <a href="https://www.usenix.org/system/files/osdi26-yao.pdf" target="_blank">Paper</a>
+          <span class="pub-affiliations" role="group" aria-label="University affiliations">
+            <img src="images/universities/eth.png" width="69" height="12" alt="ETH Zurich" title="ETH Zurich">
+            <img src="images/universities/cambridge.png" width="26" height="31" alt="University of Cambridge" title="University of Cambridge">
+            <img src="images/universities/epfl.png" width="47" height="14" alt="EPFL (Swiss Federal Institute of Technology Lausanne)" title="EPFL (Swiss Federal Institute of Technology Lausanne)">
+            <img src="images/universities/mit.png" width="36" height="21" alt="Massachusetts Institute of Technology" title="Massachusetts Institute of Technology">
+            <img src="images/universities/hkust.png" width="21" height="32" alt="The Hong Kong University of Science and Technology" title="The Hong Kong University of Science and Technology">
+          </span>
         </div>
       </li>
       <li class="pub-item">
@@ -530,6 +581,10 @@
         <div class="pub-authors"><strong>Y. Jiang</strong>, F. Fu, E. Yoneki</div>
         <div class="pub-links">
           <a href="https://arxiv.org/abs/2602.10729" target="_blank">Paper</a>
+          <span class="pub-affiliations" role="group" aria-label="University affiliations">
+            <img src="images/universities/cambridge.png" width="26" height="31" alt="University of Cambridge" title="University of Cambridge">
+            <img src="images/universities/sjtu.png" width="32" height="32" alt="Shanghai Jiao Tong University" title="Shanghai Jiao Tong University">
+          </span>
         </div>
       </li>
       <li class="pub-item">
@@ -538,6 +593,13 @@
         <div class="pub-authors"><strong>Y. Jiang</strong>, F. Fu, W. Zhao, S. Rabanser, J. Zhang, N.D. Lane, B. Yuan</div>
         <div class="pub-links">
           <a href="https://arxiv.org/abs/2506.04203" target="_blank">Paper</a>
+          <span class="pub-affiliations" role="group" aria-label="University affiliations">
+            <img src="images/universities/hkust.png" width="21" height="32" alt="The Hong Kong University of Science and Technology" title="The Hong Kong University of Science and Technology">
+            <img src="images/universities/sjtu.png" width="32" height="32" alt="Shanghai Jiao Tong University" title="Shanghai Jiao Tong University">
+            <img src="images/universities/cambridge.png" width="26" height="31" alt="University of Cambridge" title="University of Cambridge">
+            <img src="images/universities/princeton.png" width="24" height="31" alt="Princeton University" title="Princeton University">
+            <img src="images/universities/tsinghua.png" width="32" height="32" alt="Tsinghua University" title="Tsinghua University">
+          </span>
         </div>
       </li>
       <li class="pub-item">
@@ -546,6 +608,11 @@
         <div class="pub-authors">Y. Peng*, <strong>Y. Jiang</strong>*, W. Jiang, C. Wang, B. Yuan</div>
         <div class="pub-links">
           <a href="https://arxiv.org/abs/2505.05286" target="_blank">Paper</a>
+          <span class="pub-affiliations" role="group" aria-label="University affiliations">
+            <img src="images/universities/hkust.png" width="21" height="32" alt="The Hong Kong University of Science and Technology" title="The Hong Kong University of Science and Technology">
+            <img src="images/universities/eth.png" width="69" height="12" alt="ETH Zurich" title="ETH Zurich">
+            <img src="images/universities/tsinghua.png" width="32" height="32" alt="Tsinghua University" title="Tsinghua University">
+          </span>
         </div>
       </li>
       <li class="pub-item">
@@ -554,6 +621,10 @@
         <div class="pub-authors">R. Yan*, <strong>Y. Jiang</strong>*, Z. Chen, H. Mai, B. Chen, B. Yuan</div>
         <div class="pub-links">
           <a href="https://arxiv.org/abs/2508.18224" target="_blank">Paper</a>
+          <span class="pub-affiliations" role="group" aria-label="University affiliations">
+            <img src="images/universities/hkust.png" width="21" height="32" alt="The Hong Kong University of Science and Technology" title="The Hong Kong University of Science and Technology">
+            <img src="images/universities/cmu.png" width="32" height="32" alt="Carnegie Mellon University" title="Carnegie Mellon University">
+          </span>
         </div>
       </li>
       <li class="pub-item">
@@ -562,6 +633,11 @@
         <div class="pub-authors">R. Yan*, <strong>Y. Jiang</strong>*, X. Nie, F. Fu, B. Cui, B. Yuan</div>
         <div class="pub-links">
           <a href="https://arxiv.org/abs/2409.01143" target="_blank">Paper</a>
+          <span class="pub-affiliations" role="group" aria-label="University affiliations">
+            <img src="images/universities/hkust.png" width="21" height="32" alt="The Hong Kong University of Science and Technology" title="The Hong Kong University of Science and Technology">
+            <img src="images/universities/pku.png" width="32" height="32" alt="Peking University" title="Peking University">
+            <img src="images/universities/sjtu.png" width="32" height="32" alt="Shanghai Jiao Tong University" title="Shanghai Jiao Tong University">
+          </span>
         </div>
       </li>
       <li class="pub-item">
@@ -570,6 +646,10 @@
         <div class="pub-authors">G. He*, <strong>Y. Jiang</strong>*, W. Xiao, K. Jiang, S. Wang, J. Wang, Z. Du, Z. Jiang, X. Zhang, B. Yuan, E. Yoneki</div>
         <div class="pub-links">
           <a href="https://arxiv.org/abs/2509.15940" target="_blank">Paper</a>
+          <span class="pub-affiliations" role="group" aria-label="University affiliations">
+            <img src="images/universities/cambridge.png" width="26" height="31" alt="University of Cambridge" title="University of Cambridge">
+            <img src="images/universities/hkust.png" width="21" height="32" alt="The Hong Kong University of Science and Technology" title="The Hong Kong University of Science and Technology">
+          </span>
         </div>
       </li>
       <li class="pub-item">
@@ -578,6 +658,13 @@
         <div class="pub-authors"><strong>Y. Jiang</strong>, F. Fu, X. Yao, G. He, X. Miao, A. Klimovic, B. Cui, B. Yuan, E. Yoneki</div>
         <div class="pub-links">
           <a href="https://arxiv.org/abs/2502.00722" target="_blank">Paper</a>
+          <span class="pub-affiliations" role="group" aria-label="University affiliations">
+            <img src="images/universities/cambridge.png" width="26" height="31" alt="University of Cambridge" title="University of Cambridge">
+            <img src="images/universities/hkust.png" width="21" height="32" alt="The Hong Kong University of Science and Technology" title="The Hong Kong University of Science and Technology">
+            <img src="images/universities/pku.png" width="32" height="32" alt="Peking University" title="Peking University">
+            <img src="images/universities/eth.png" width="69" height="12" alt="ETH Zurich" title="ETH Zurich">
+            <img src="images/universities/purdue.png" width="37" height="21" alt="Purdue University" title="Purdue University">
+          </span>
         </div>
       </li>
       <li class="pub-item">
@@ -586,6 +673,11 @@
         <div class="pub-authors"><strong>Y. Jiang</strong>, F. Fu, X. Yao, T. Wang, A. Klimovic, E. Yoneki</div>
         <div class="pub-links">
           <a href="https://arxiv.org/abs/2502.09334" target="_blank">Paper</a>
+          <span class="pub-affiliations" role="group" aria-label="University affiliations">
+            <img src="images/universities/cambridge.png" width="26" height="31" alt="University of Cambridge" title="University of Cambridge">
+            <img src="images/universities/pku.png" width="32" height="32" alt="Peking University" title="Peking University">
+            <img src="images/universities/eth.png" width="69" height="12" alt="ETH Zurich" title="ETH Zurich">
+          </span>
         </div>
       </li>
       <li class="pub-item">
@@ -594,6 +686,9 @@
         <div class="pub-authors"><strong>Y. Jiang</strong>, R. Yan, B. Yuan</div>
         <div class="pub-links">
           <a href="https://arxiv.org/abs/2502.07903" target="_blank">Paper</a>
+          <span class="pub-affiliations" role="group" aria-label="University affiliations">
+            <img src="images/universities/hkust.png" width="21" height="32" alt="The Hong Kong University of Science and Technology" title="The Hong Kong University of Science and Technology">
+          </span>
         </div>
       </li>
       <li class="pub-item">
@@ -602,6 +697,11 @@
         <div class="pub-authors"><strong>Y. Jiang</strong>, R. Yan, X. Yao, Y. Zhou, B. Chen, B. Yuan</div>
         <div class="pub-links">
           <a href="https://arxiv.org/abs/2311.11514" target="_blank">Paper</a>
+          <span class="pub-affiliations" role="group" aria-label="University affiliations">
+            <img src="images/universities/hkust.png" width="21" height="32" alt="The Hong Kong University of Science and Technology" title="The Hong Kong University of Science and Technology">
+            <img src="images/universities/eth.png" width="69" height="12" alt="ETH Zurich" title="ETH Zurich">
+            <img src="images/universities/cmu.png" width="32" height="32" alt="Carnegie Mellon University" title="Carnegie Mellon University">
+          </span>
         </div>
       </li>
       <li class="pub-item">
@@ -610,6 +710,10 @@
         <div class="pub-authors">Y. Wang, <strong>Y. Jiang</strong>, X. Miao, F. Fu, S. Zhu, X. Nie, Y. Tu, B. Cui</div>
         <div class="pub-links">
           <a href="https://arxiv.org/abs/2307.02031" target="_blank">Paper</a>
+          <span class="pub-affiliations" role="group" aria-label="University affiliations">
+            <img src="images/universities/pku.png" width="32" height="32" alt="Peking University" title="Peking University">
+            <img src="images/universities/cmu.png" width="32" height="32" alt="Carnegie Mellon University" title="Carnegie Mellon University">
+          </span>
         </div>
       </li>
       <li class="pub-item">
@@ -618,6 +722,10 @@
         <div class="pub-authors">X. Miao*, Y. Wang*, <strong>Y. Jiang</strong>*, C. Shi, X. Nie, H. Zhang, B. Cui</div>
         <div class="pub-links">
           <a href="https://arxiv.org/abs/2211.13878" target="_blank">Paper</a>
+          <span class="pub-affiliations" role="group" aria-label="University affiliations">
+            <img src="images/universities/pku.png" width="32" height="32" alt="Peking University" title="Peking University">
+            <img src="images/universities/cmu.png" width="32" height="32" alt="Carnegie Mellon University" title="Carnegie Mellon University">
+          </span>
         </div>
       </li>
       <li class="pub-item">
@@ -626,6 +734,10 @@
         <div class="pub-authors"><strong>Y. Jiang</strong>, F. Fu, X. Miao, X. Nie, B. Cui</div>
         <div class="pub-links">
           <a href="https://arxiv.org/abs/2209.13258" target="_blank">Paper</a>
+          <span class="pub-affiliations" role="group" aria-label="University affiliations">
+            <img src="images/universities/pku.png" width="32" height="32" alt="Peking University" title="Peking University">
+            <img src="images/universities/cmu.png" width="32" height="32" alt="Carnegie Mellon University" title="Carnegie Mellon University">
+          </span>
         </div>
       </li>
       <li class="pub-item">
@@ -634,6 +746,9 @@
         <div class="pub-authors"><strong>Y. Jiang</strong>, H. Gu, Y. Lu, X. Yu</div>
         <div class="pub-links">
           <a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9211480" target="_blank">Paper</a>
+          <span class="pub-affiliations" role="group" aria-label="University affiliations">
+            <img src="images/universities/xidian.png" width="32" height="32" alt="Xidian University" title="Xidian University">
+          </span>
         </div>
       </li>
     </ul>
